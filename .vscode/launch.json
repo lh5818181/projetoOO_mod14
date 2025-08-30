@@ -1,0 +1,17 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "com.meuprojeto.app.App",
+            "projectName": "ativ-mod14-versao1_c9451495"
+        },
+        {
+            "type": "java",
+            "name": "Java",
+            "request": "launch",
+            "stopOnEntry": false
+        }
+    ]
+}
